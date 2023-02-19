@@ -1,4 +1,4 @@
-## CMD-messenger
-* [[Test]]
-## Memory Consumtion
-* [[Test]]
+## CMD-Messenger
+* [[Explanation]]
+## Memory Consumption
+* [[Infos]]
