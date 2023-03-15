@@ -12,20 +12,30 @@
 | Output Shifter    | 15 byte | 9 byte    |
 | Led Segment       | 28 byte | 22 byte   |
 | Servos            | 23 byte | 23 byte   |
-| Stepper           | 14 byte |           |
+| Stepper           | 14 byte | 14 byte   |
 
 # Memory consumption
 
 ## Mega:
 
-NormalIO
+### NormalIO
+
+```
 RAM:   [======    ]  55.3% (used 4528 bytes from 8192 bytes)
-Flash: [=         ]  10.8% (used 27534 bytes from 253952 bytes)  -> 226.418 bytes left
-FastIO
+Flash: [=         ]  10.8% (used 27534 bytes from 253952 bytes)
+```
+
+-> 226.418 bytes left
+
+### FastIO
+```
 RAM:   [======    ]  55.4% (used 4540 bytes from 8192 bytes)
-Flash: [=         ]  11.2% (used 28354 bytes from 253952 bytes)  -> 225.598 bytes left
+Flash: [=         ]  11.2% (used 28354 bytes from 253952 bytes)
+```
+-> 225.598 bytes left
 
 Device Buffer 1496 byte
+
 Name Buffer with 1000 byte can be freed up
 
 Bytes which are requested from the device buffer
@@ -46,14 +56,21 @@ Bytes which are requested from the device buffer
 
 ## Micro:
 
-NormalIO
+### NormalIO
+```
 RAM:   [========  ]  76.6% (used 1960 bytes from 2560 bytes)
-Flash: [==========]  97.4% (used 27916 bytes from 28672 bytes)  -> 756 bytes left
-FastIO
+Flash: [==========]  97.4% (used 27916 bytes from 28672 bytes)
+```
+-> 756 bytes left
+### FastIO
+```
 RAM:   [========  ]  77.0% (used 1972 bytes from 2560 bytes)
-Flash: [==========]  100.2% (used 28718 bytes from 28672 bytes) -> exceeds Flash!!!
+Flash: [==========]  100.2% (used 28718 bytes from 28672 bytes)
+```
+-> exceeds Flash!!!
 
 Device Buffer 440 byte
+
 Name Buffer with 350 byte can be freed up
 
 Bytes which are requested from the device buffer
@@ -76,14 +93,21 @@ Bytes which are requested from the device buffer
 
 ## Uno/Nano:
 
-NormalIO
+### NormalIO
+```
 RAM:   [========= ]  86.6% (used 1773 bytes from 2048 bytes)
-Flash: [========  ]  83.3% (used 25598 bytes from 30720 bytes)  -> 5.122 bytes left
-FastIO
+Flash: [========  ]  83.3% (used 25598 bytes from 30720 bytes)
+```
+-> 5.122 bytes left
+### FastIO
+```
 RAM:   [========= ]  87.2% (used 1785 bytes from 2048 bytes)
-Flash: [========= ]  86.0% (used 26418 bytes from 30720 bytes)  -> 4.302 bytes left
+Flash: [========= ]  86.0% (used 26418 bytes from 30720 bytes)
+```
+-> 4.302 bytes left
 
 Device Buffer 286 byte
+
 Name Buffer with 220 byte can be freed up
 
 Bytes which are requested from the device buffer
@@ -104,14 +128,21 @@ Bytes which are requested from the device buffer
 
 ## Pico:
 
-NormalIO
+### NormalIO
+```
 RAM:   [=         ]   7.1% (used 18504 bytes from 262144 bytes)
-Flash: [          ]   3.6% (used 74892 bytes from 2093056 bytes)  -> 2.018.164 bytes left
-FastIO
+Flash: [          ]   3.6% (used 74892 bytes from 2093056 bytes)
+```
+-> 2.018.164 bytes left
+### FastIO
+```
 RAM:   [=         ]   7.1% (used 18536 bytes from 262144 bytes)
-Flash: [          ]   3.6% (used 75220 bytes from 2093056 bytes)  -> 2.017.836 bytes left
+Flash: [          ]   3.6% (used 75220 bytes from 2093056 bytes)
+```
+-> 2.017.836 bytes left
 
 Device Buffer 1496 byte
+
 Name Buffer with 1000 byte can be freed up
 
 Bytes which are requested from the device buffer
