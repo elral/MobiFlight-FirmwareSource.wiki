@@ -1,5 +1,5 @@
+# Device Buffer, usage per device
 
-Device Buffer, usage per device
 -------------------------------------------------
                         Fast IO |   NormalIO
 analog device           29 byte |   29 byte
@@ -16,9 +16,9 @@ stepper                 14 byte |   14 byte
 -------------------------------------------------
 
 
-Memory consumption
+# Memory consumption
 -------------------------------------------------
-Mega:
+## Mega:
 NormalIO
 RAM:   [======    ]  55.3% (used 4528 bytes from 8192 bytes)
 Flash: [=         ]  10.8% (used 27534 bytes from 253952 bytes)  -> 226.418 bytes left
@@ -44,7 +44,7 @@ Bytes which are requested from the device buffer
 4  MUX:              36 byte  |      24 byte
 -----------------------------------------------------------------------------------
 
-Micro:
+## Micro:
 NormalIO
 RAM:   [========  ]  76.6% (used 1960 bytes from 2560 bytes)
 Flash: [==========]  97.4% (used 27916 bytes from 28672 bytes)  -> 756 bytes left
@@ -70,7 +70,7 @@ Bytes which are requested from the device buffer
 3  MUX:              27 byte  |      18 byte
 -----------------------------------------------------------------------------------
 
-Uno/Nano:
+## Uno/Nano:
 NormalIO
 RAM:   [========= ]  86.6% (used 1773 bytes from 2048 bytes)
 Flash: [========  ]  83.3% (used 25598 bytes from 30720 bytes)  -> 5.122 bytes left
@@ -96,7 +96,7 @@ Bytes which are requested from the device buffer
 3  MUX:              27 byte  |      18 byte
 -----------------------------------------------------------------------------------
 
-Pico:
+## Pico:
 NormalIO
 RAM:   [=         ]   7.1% (used 18504 bytes from 262144 bytes)
 Flash: [          ]   3.6% (used 74892 bytes from 2093056 bytes)  -> 2.018.164 bytes left
@@ -123,7 +123,7 @@ Bytes which are requested from the device buffer
 -----------------------------------------------------------------------------------
 
 
-Time consumption
+# Time consumption
 -----------------------------------------------------------------------------------
                         Atmega                  |       Pico (measurements from month ago)
                   NormalIO  |     FastIO        |    NormalIO   |     FastIO
@@ -152,7 +152,7 @@ Readin time forEncoders:
 * 10ms: even slow turning does not work
 
 
-Summary:
+# Summary:
 * Mega does not have any Flash or RAM limitations for now.
 * ProMicro has 756 bytes in Flash and 600 bytes in RAM left
     - very likely that no additional device will fit into the Flash
