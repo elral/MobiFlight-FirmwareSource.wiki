@@ -179,13 +179,8 @@ Bytes which are requested from the device buffer
 
 # Consequences for encoders:
 
--> Encoders on MUX are possible for Mega and Pico, Fast IO could be used from sight of memory
-   and is usefull at least for the Mega (8Mhz!) due to the amount of possible devices.
-   For now 20 encoders can be defined for the Mega, if really more encoders are required the
-   maximum could be increased (connected to I/O's).
--> for SimVim users (using a Mega) encoders on MUX are helping to move to Mobiflight
--> for Pico users (very limited for now) it could be a requirement in the future
--> Encoders on MUX for the Uno/Nano is limited (due to RAM consumption and available pins)
-   to one MUX with 8 encoders and 6 encoders connected to I/O's.
--> Encoders should be read in within 2ms, delays due to output devices are acceptable
-   but the main loop time should not be exceeded
+* Encoders on MUX are possible for Mega and Pico, Fast IO could be used from sight of memory and is usefull at least for the Mega (8Mhz!) due to the amount of possible devices. For now 20 encoders can be defined for the Mega, if really more encoders are required the maximum could be increased (connected to I/O's).
+* for SimVim users (using a Mega) encoders on MUX are helping to move to Mobiflight
+* for Pico users (very limited for now) it could be a requirement in the future
+* Encoders on MUX for the Uno/Nano is limited (due to RAM consumption and available pins) to one MUX with 8 encoders and 6 encoders connected to I/O's.
+* Encoders should be read in within 2ms, delays due to output devices are acceptable but the main loop time should not be exceeded
